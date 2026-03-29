@@ -1,0 +1,127 @@
+.listContainer {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+  border: 1px solid #e5e7eb;
+}
+
+/* HEADER */
+
+.listHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.titleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.listTitle {
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.listSubtitle {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.clientCount {
+  background: #f3f4f6;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 12px;
+}
+
+/* SEARCH */
+
+.searchBar {
+  position: relative;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+}
+
+.searchInput {
+  width: 100%;
+  height: 44px;
+  padding-left: 40px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+}
+
+/* FILTER ROW */
+
+.filtersRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* FILTERS */
+
+.statusFilters {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.filterChip {
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  font-size: 11px;
+  font-weight: 800;
+  background: white;
+  cursor: pointer;
+}
+
+.filterChipActive {
+  background: #7c3aed;
+  color: white;
+  border: none;
+}
+
+.filterCount {
+  margin-left: 4px;
+  font-size: 10px;
+}
+
+/* SORT */
+
+.sortBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+
+.sortSelect {
+  border: none;
+  background: transparent;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* GRID */
+
+.clientGrid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px;
+}

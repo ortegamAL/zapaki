@@ -1,0 +1,148 @@
+.banner {
+  width: 100%;
+  border: 1px solid #f04438;
+  background: linear-gradient(135deg, #fff5f4 0%, #ffffff 100%);
+  border-radius: 22px;
+  padding: 20px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  transition: all 0.2s ease;
+}
+
+.banner:hover {
+  box-shadow: 0 12px 30px rgba(240, 68, 56, 0.12);
+  transform: translateY(-1px);
+}
+
+.iconWrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  background: #fee4e2;
+  color: #d92d20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.titleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.25;
+  color: #7a271a;
+}
+
+.badgeButton {
+  border: none;
+  background: #ffe4e1;
+  color: #b42318;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.badgeButton:hover {
+  background: #ffd5d1;
+}
+
+.description {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #912018;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.primaryButton {
+  background: #7c3aed;
+  color: white;
+  border: none;
+  padding: 11px 14px;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 13px;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.primaryButton:hover:not(:disabled) {
+  background: #6d28d9;
+}
+
+.secondaryButton {
+  border: 1px solid #f1b7ae;
+  background: #fff1f0;
+  color: #b42318;
+  padding: 11px 14px;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 13px;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.secondaryButton:hover:not(:disabled) {
+  background: #ffe4e1;
+}
+
+.primaryButton:disabled,
+.secondaryButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 760px) {
+  .banner {
+    padding: 16px;
+  }
+
+  .titleRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .primaryButton,
+  .secondaryButton {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,399 @@
+.card {
+  border: 1px solid #e4e7ec;
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 2px 10px rgba(16, 24, 40, 0.03);
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 10px 24px rgba(16, 24, 40, 0.08);
+  transform: translateY(-1px);
+}
+
+.cardAttention {
+  border-color: #f5c451;
+}
+
+.cardVip {
+  border-color: #d6bbfb;
+}
+
+.cardLost {
+  opacity: 0.75;
+}
+
+.cardHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cardTitleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.nameBlock {
+  min-width: 0;
+}
+
+.clientName {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.2;
+  font-weight: 800;
+  color: #101828;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  word-break: break-word;
+}
+
+.attentionDot {
+  color: #f59e0b;
+  font-size: 12px;
+}
+
+.contactHint {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #667085;
+  font-weight: 600;
+}
+
+.menuContainer {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.menuButton {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #eef2f6;
+  background: #f8fafc;
+  color: #667085;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.menuButton:hover {
+  background: #f1f5f9;
+}
+
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  min-width: 170px;
+  border: 1px solid #e4e7ec;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 18px 32px rgba(16, 24, 40, 0.12);
+  padding: 8px;
+  z-index: 20;
+}
+
+.dropdownItem {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: #344054;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.dropdownItem:hover {
+  background: #f8fafc;
+}
+
+.dropdownItemDanger {
+  color: #b42318;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.badge,
+.badgeAttention,
+.profileBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.badge-novo {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.badge-lead,
+.badge-em_contato {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.badge-aguardando {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.badge-cliente {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.badge-vip {
+  background: #f3e8ff;
+  color: #7e22ce;
+}
+
+.badge-perdido {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+.badgeAttention {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.profileBadge {
+  border: 1px solid transparent;
+}
+
+.profile-cold {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.profile-warm {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.profile-hot {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.profile-loyal {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.profile-vip {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.attentionReason {
+  border: 1px solid #f5d36a;
+  background: #fffdf5;
+  color: #9a6700;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.whatsappRow {
+  border: 1px solid #e7eaf3;
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.whatsappInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.icon {
+  color: #16a34a;
+  flex-shrink: 0;
+}
+
+.whatsappNumber {
+  font-size: 16px;
+  font-weight: 800;
+  color: #1f2937;
+  word-break: break-word;
+}
+
+.iconButton {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #d0d5dd;
+  background: #ffffff;
+  color: #667085;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.iconButton:hover {
+  background: #f9fafb;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.metric {
+  border: 1px solid #e7eaf3;
+  background: #f8fafc;
+  border-radius: 14px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.metricLabel {
+  font-size: 11px;
+  font-weight: 800;
+  color: #6b7280;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.metricValue {
+  font-size: 15px;
+  font-weight: 800;
+  color: #111827;
+  line-height: 1.35;
+}
+
+.notes {
+  border: 1px solid #e7eaf3;
+  background: #fafafa;
+  border-radius: 14px;
+  padding: 12px 14px;
+}
+
+.notes p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #6b7280;
+}
+
+.cardFooter {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footerRowPrimary,
+.footerRowSecondary {
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr;
+  gap: 10px;
+}
+
+.buttonPrimary,
+.buttonAI,
+.buttonSecondary {
+  border: none;
+  border-radius: 14px;
+  min-height: 48px;
+  padding: 12px 14px;
+  font-size: 14px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.buttonPrimary {
+  background: #52b55b;
+  color: #ffffff;
+}
+
+.buttonPrimary:hover {
+  background: #429d4a;
+}
+
+.buttonAI {
+  background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
+  color: #ffffff;
+}
+
+.buttonAI:hover {
+  filter: brightness(0.97);
+}
+
+.buttonSecondary {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.buttonSecondary:hover {
+  background: #e5e7eb;
+}
+
+.buttonPrimary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+  .metrics,
+  .footerRowPrimary,
+  .footerRowSecondary {
+    grid-template-columns: 1fr;
+  }
+
+  .clientName {
+    font-size: 17px;
+  }
+
+  .whatsappNumber {
+    font-size: 15px;
+  }
+}
